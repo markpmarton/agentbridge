@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.9.3](https://github.com/a2aproject/agentbridge/compare/agntcy-agentbridge-mas-v0.9.2...agntcy-agentbridge-mas-v0.9.3) - 2026-12-08
+
+### Other
+
+- org rename ([#172](https://github.com/a2aproject/agentbridge/pull/172))
+
 ## [0.9.2](https://github.com/a2aproject/agentbridge/compare/agntcy-agentbridge-mas-v0.9.1...agntcy-agentbridge-mas-v0.9.2) - 2026-12-08
 
 ### Fixed

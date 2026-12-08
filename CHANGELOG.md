@@ -7,6 +7,12 @@ workspace-wide view of each release.
 
 ## [Unreleased]
 
+## [0.8.2](https://github.com/a2aproject/agentbridge/compare/agntcy-agentbridge-cli-v0.8.1...agntcy-agentbridge-cli-v0.8.2) - 2026-12-08
+
+### Other
+
+- org rename ([#172](https://github.com/a2aproject/agentbridge/pull/172))
+
 ## [0.8.1](https://github.com/a2aproject/agentbridge/compare/agntcy-agentbridge-cli-v0.8.0...agntcy-agentbridge-cli-v0.8.1) - 2026-12-08
 
 ### Fixed
